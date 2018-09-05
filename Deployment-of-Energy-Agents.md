@@ -10,8 +10,9 @@ An Energy Agent can be deployed in one of different operating modes, which influ
 * Testbed real: The Energy Agent is now connected to a real technical system, but is interacts with a simulation environment via Proxy Agent. This mode can be used to test real hardware against a simulation (hardware-in-a-loop).
 * Real system: The Energy Agent is no longer interacting with a simulation, but running “on its own”, possibly interacting with other Energy Agents via ACL. This mode can be used for field tests or real operation.
 * Real system IO simulated: The Energy Agent is running without a simulation environment like in the real system mode, but the technical system is simulated again. This mode can be used to simulate additional systems in the context of a field test. Not fully implemented yet!
-The first four modes and their position in the Energy Agent development cycle are visualized in the following image
+The first four modes and their position in the Energy Agent development cycle are visualized in the following image.
+
 ![Energy Agent Operating Modes](https://raw.githubusercontent.com/EnFlexIT/EnergyAgentExample/master/docs/images/deployment/operatingModes.png)
 
-
-
+## Central Executive Agent (CEA)
+The Central Executive Agent plays an important administrative role for deployed agents. It establishes the connection between a deployed testbed agent and its’ proxy agent in the simulation, and provides a central “phone book”, from which the AID of any other agent in the system can be requested. For field tests and real application in isolated networks, it is the connection point to the outer world, providing updates for the isolated Energy Agents and monitoring and maintenance access for the user. To make this possible, every deployed agent must be able to reach the CEA, therefore its’ AID must be provided to the Energy Agent at deployment time.
