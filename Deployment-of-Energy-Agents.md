@@ -10,6 +10,8 @@ An Energy Agent can be deployed in one of different operating modes, which influ
 * Testbed real: The Energy Agent is now connected to a real technical system, but is interacts with a simulation environment via Proxy Agent. This mode can be used to test real hardware against a simulation (hardware-in-a-loop).
 * Real system: The Energy Agent is no longer interacting with a simulation, but running “on its own”, possibly interacting with other Energy Agents via ACL. This mode can be used for field tests or real operation.
 * Real system IO simulated: The Energy Agent is running without a simulation environment like in the real system mode, but the technical system is simulated again. This mode can be used to simulate additional systems in the context of a field test. Not fully implemented yet!
+The first four modes and their position in the Energy Agent development cycle are visualized in the following image
+![Energy Agent Operating Modes](https://raw.githubusercontent.com/EnFlexIT/EnergyAgentExample/master/docs/images/deployment/operatingModes.png)
 
 
 
