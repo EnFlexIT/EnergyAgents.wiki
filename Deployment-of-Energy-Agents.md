@@ -28,7 +28,7 @@ On the environment model panel, select one or more network components to deploy 
 
 ![The deployment button](https://raw.githubusercontent.com/EnFlexIT/EnergyAgentExample/master/docs/images/deployment/deploymentButton.png)
 
-## 2. The deplyoment dialog
+## 2. The deployment dialog
 For correct execution of the deployed agents, several settings must be specified. A set of default settings can be defined using the Deployment Settings panel in the project window. When clicking on the deployment button, a deployment dialog will be shown and initialized with these default settings, which can be modified for the individual deployment. All relevant settings will be explained in the following.
 
 ![The deployment dialog](https://raw.githubusercontent.com/EnFlexIT/EnergyAgentExample/master/docs/images/deployment/deploymentDialog.png)
